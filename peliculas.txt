@@ -1,6 +1,4 @@
-<<<<<<< HEAD
-La vida de BrianMonty Python and the Holy Grail
-=======
+Monty Python and the Holy Grail
 La vida de Brian
 Forest gump
->>>>>>> 619126e22b8342df988911321c07a794337ae30c
+Animales fantasticos
