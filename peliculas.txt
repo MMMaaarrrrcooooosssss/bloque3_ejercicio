@@ -1,4 +1,9 @@
 Monty Python and the Holy Grail
 La vida de Brian
 Forest gump
+<<<<<<< HEAD
 Animales fantasticos
+=======
+>>>>>>> 619126e22b8342df988911321c07a794337ae30c
+El sentido de la vida
+>>>>>>> 8d722f7 (añadir otra peli)
